@@ -4,4 +4,4 @@ Welcome to the GenyBundle-demo wiki!
 
     php app/console assetic:dump
 
-     php app/console assets:install --symlink
+    php app/console assets:install --symlink
